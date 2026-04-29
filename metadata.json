@@ -1,0 +1,9 @@
+{
+  "name": "IGSCRAP",
+  "description": "Professional Instagram follower export and data analysis tool with custom branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "data_export",
+    "instagram_analysis"
+  ]
+}
